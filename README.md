@@ -16,3 +16,12 @@ Backend en Spring Boot (puerto 8080) y app cliente en Flutter (puerto 8081) que 
 | POST | /api/libros | 201 Created |
 | PUT | /api/libros/{id} | 200 OK |
 | DELETE | /api/libros/{id} | 204 No Content |
+
+## Cómo ejecutar
+
+1. Backend: abrir `BibliotecaApiApplication.java` y ejecutarlo (inicia en http://localhost:8080).
+2. App Flutter:
+
+       cd biblioteca_app
+       flutter pub get
+       flutter run -d chrome --web-port 8081
